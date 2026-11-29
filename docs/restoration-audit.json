@@ -1,0 +1,68 @@
+{
+  "lake_build": true,
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sha256": {
+    "RestorationFootprint.lean": "5363e90f548c6d48aeb556e30f4b9a90afd5955d24727e7e02c8fae1e9f8559c",
+    "axioms.log": "8e2bbdb7bfbe7df22bc3c7f1784d4017470f6d87164c1b31ed77bb0152d34eb3",
+    "lake.log": "6f9bcf10141b901ce2a8d1823410829788caa69a422e9ef76715232a4309f6d3"
+  },
+  "theorems": {
+    "complete_cut_statement_pin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "count_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "covered_by_exposed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exposed_subset_receipt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "invalid_cut_strictly_above_reject_all": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "larger_base_shrinks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "mem_exposed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "minimal_cut_for_fixed_selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "minimum_price": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "multidimensional_price": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "reusing_one_object": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "warnings": 0
+}

@@ -33,6 +33,10 @@ The scope of each result is given with it.
 | `StructuredRobustCertificates` | low-rank class `δ_j = ⟨u_j, y⟩`, `‖y‖ ≤ ρ`: robust top-1 **iff** `z_i − z_j > ρ‖u_i − u_j‖` | [L-known] | dual-norm characterization; the supremum is attained, so the certificate is exact |
 | | sign class `y ≥ 0`, `∑ y_k ≤ ρ`: robust **iff** `z_i − z_j > ρ·max(0, max_k(u_jk − u_ik))` | [L-known] | linear functionals are maximized at vertices of the scaled simplex; `ρ > 0` |
 | | **separation**: with the same rows and radius, the sign constraint certifies a margin of `1/2` that the unconstrained ball rejects (it needs `> 1`) | [L] | explicit instance with two classes and one latent coordinate |
+| `RestorationFootprint` | A complete purchase receipt contains the union of the demands minus the valid base receipt. The marginal union attains the minimum price. | [L-known] | fixed object identities, nonnegative additive prices and one period of lawful residency |
+| | The same receipt minimizes every additive resource charge. Optional, revealed batch selection reduces to maximal closure with one startup cost. | [L-known] | the cut contract is formalized. The flow implementation is checked against receipt enumeration |
+
+[Statement, proof, examples and scope](docs/restoration-footprint.md).
 
 Open questions:
 
@@ -48,6 +52,7 @@ Open questions:
 lake exe cache get
 lake build
 scripts/audit.sh     # #print axioms for every theorem; fails on sorry, warnings or extra axioms
+python3 scripts/check_restoration.py /tmp/restoration-footprint.json
 ```
 
 Pinned toolchain: `leanprover/lean4:v4.33.1`, Mathlib `v4.33.1`
