@@ -53,6 +53,10 @@ scripts/audit.sh     # #print axioms for every theorem; fails on sorry, warnings
 Pinned toolchain: `leanprover/lean4:v4.33.1`, Mathlib `v4.33.1`
 (commit `0df444a360eaa60ab8c11dca51a86af692955474`).
 
+## Weighted observations
+
+`OnDemandPrecision.WeightedPageBounds` gives a sharp signed-endpoint criterion for a normalized read with interval weights. The centered page estimate uses value dispersion and a pivot that may depend on the supplied weights. [Statements and proofs](WeightedPages.md)
+
 ## License
 
 MIT
