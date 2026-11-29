@@ -1,0 +1,11 @@
+import OnDemandPrecision
+#print axioms ContinuationEnvelope.centered_transport
+#print axioms ContinuationEnvelope.difference
+#print axioms ContinuationEnvelope.endpoint_iff
+#print axioms ContinuationEnvelope.halfTest_iff
+#print axioms ContinuationEnvelope.interpolate
+#print axioms ContinuationEnvelope.present_read_is_insufficient
+#print axioms ContinuationEnvelope.scale_attained
+#print axioms ContinuationEnvelope.scale_sensitivity
+#print axioms ContinuationEnvelope.uniform_iff
+#print axioms ContinuationEnvelope.zero_tolerance
