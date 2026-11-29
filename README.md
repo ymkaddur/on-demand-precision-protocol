@@ -23,6 +23,12 @@ The scope of each result is given with it.
 
 ## Contents
 
+[Aligned acquisition and conditional sharing](ALIGNED_ACQUISITION.md) gives the exact minimum
+aligned byte cover, the uncapped additive gap rule, the alignment condition for compact records,
+and a support-sensitive criterion for sharing an injective diagonal preparation. The elementary
+identities are formalized in Lean. The capped-gap counterexample and dynamic program have an
+independent exhaustive verifier.
+
 | Module | Statement | Status | Scope |
 |--------|-----------|--------|-------|
 | `TwoStageProtocol` | **No false positive**: if the protocol accepts `i`, then `i` is the exact strict argmax | [L] | every input whose estimates satisfy `‖zb − z‖∞ ≤ εb` and `|zr_j − z_j| ≤ εr` on `R`; nothing else is assumed |
