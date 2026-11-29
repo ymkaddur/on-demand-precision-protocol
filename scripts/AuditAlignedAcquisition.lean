@@ -1,0 +1,9 @@
+import OnDemandPrecision.AlignedAcquisition
+
+#print axioms AlignedAcquisition.covers_iff_contains_footprint
+#print axioms AlignedAcquisition.minimum_fetched_bytes
+#print axioms AlignedAcquisition.gapRule_cost
+#print axioms AlignedAcquisition.gapRule_minimal
+#print axioms AlignedAcquisition.compact_records_align
+#print axioms AlignedAcquisition.compact_alignment_iff
+#print axioms AlignedAcquisition.shared_diagonal_iff
