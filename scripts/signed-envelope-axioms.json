@@ -1,0 +1,85 @@
+{
+  "axioms": {
+    "SignedEnvelope.all_above_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.changed_query_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.corner_attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.corner_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.endpoint_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.endpoint_positive_part": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.follow_of_separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.lower_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.normalized_above_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.normalized_box_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.normalized_masked_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.positive_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.positive_part_secant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.shared_weight_improves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SignedEnvelope.strict_cancellation_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "module_sha256": "2a05c2c0377670653fc79517f0870314de373a55808d00c4d9e3c71fc2130c70",
+  "package": "OnDemandPrecision",
+  "root_sha256": "c21e0cd0e6f3f377d9dc484b151a120012c310c8131088c1ab3b007499efd55f",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "warnings": 0
+}
