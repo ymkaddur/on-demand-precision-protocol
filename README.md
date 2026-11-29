@@ -56,3 +56,5 @@ Pinned toolchain: `leanprover/lean4:v4.33.1`, Mathlib `v4.33.1`
 ## License
 
 MIT
+
+The finite test for two normalized reads under common future mass has a constructive rational verifier. [Statement, proof and scope](CONTINUATION_ENVELOPE.md).

@@ -1,0 +1,61 @@
+{
+  "axioms": {
+    "ContinuationEnvelope.centered_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.endpoint_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.halfTest_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.interpolate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.present_read_is_insufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.scale_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.scale_sensitivity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.uniform_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ContinuationEnvelope.zero_tolerance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "module_sha256": "51e06ad83bc6d8d0f2f6b19bfd32de3aa78ffd0ba74f55a8adf5203637445f45",
+  "package": "OnDemandPrecision",
+  "root_digest_encoding": "canonical LF",
+  "root_sha256": "d6f698d145d4134bc2bf3bbd4edc21a30f71af4daf46425269bc5cd54de0ae95",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "warnings": 0
+}
