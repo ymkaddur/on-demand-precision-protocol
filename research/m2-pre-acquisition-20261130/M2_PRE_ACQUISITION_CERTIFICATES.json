@@ -1,0 +1,40 @@
+{
+  "contract": "Exact current-version group sum intervals and robust common success; authenticate actual source, not provided by checksum",
+  "prototype": "pre_certificate.js",
+  "results": "PRE_CERTIFICATE_RESULTS.json",
+  "microPageBytes": 256,
+  "banks": 3,
+  "decisions": 108,
+  "early": [
+    11,
+    0,
+    2
+  ],
+  "readPagesPrefix": [
+    118,
+    140,
+    131
+  ],
+  "readPagesExact": [
+    129,
+    140,
+    138
+  ],
+  "buildPagesPerCompiledArm": 192,
+  "coalesced4KiB": {
+    "compiledBoth": 29,
+    "raw": 72,
+    "oneQueryRaw": 6,
+    "oneQueryCompiled": 7
+  },
+  "physicalMeasured": false,
+  "costs": [
+    "discover/build",
+    "acquire metadata/fields",
+    "verify contrasts",
+    "execute",
+    "restore/version",
+    "writer touches"
+  ],
+  "falsifier": "Both packed aggregate formats fit same 4KiB page; no unique prefix gain. Full scan for discovery can lose on short horizon."
+}

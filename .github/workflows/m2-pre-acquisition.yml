@@ -1,0 +1,24 @@
+name: M2 pre-acquisition mirror
+on:
+  push:
+    paths:
+      - 'research/m2-pre-acquisition-20261130/**'
+      - '.github/workflows/m2-pre-acquisition.yml'
+  pull_request:
+    paths:
+      - 'research/m2-pre-acquisition-20261130/**'
+      - '.github/workflows/m2-pre-acquisition.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          cd research/m2-pre-acquisition-20261130
+          node pre_certificate.js > "$RUNNER_TEMP/results.json"
+          diff -u PRE_CERTIFICATE_RESULTS.json "$RUNNER_TEMP/results.json"

@@ -1,0 +1,1083 @@
+{
+  "repairChecks": 45,
+  "packedRoundtrips": 1152,
+  "coalesced": {
+    "pageB": 4096,
+    "rawPages": 6,
+    "compiledPayloadB": 528,
+    "manifestB": 256,
+    "compiledPages": 1,
+    "rawCold": 72,
+    "compiledCold": 17,
+    "build": 12,
+    "compiledTotal": 29,
+    "shortOneQueryRaw": 6,
+    "shortOneQueryCompiled": 7,
+    "scope": "Coalesced 4KiB page model: one aligned extent holds manifest and all exact aggregates or prefix+suffix; both read identical one page/menu, six/offmenu, two full builds. Cold per query; no actual hardware."
+  },
+  "scope": "Synthetic actual packed int4 micro-pages (256 bytes, NOT physical 4KiB), 96 tiles, 4 group sums each. Exact top1 with deterministic tie, adaptive query, one off-menu raw fallback, generation change requires rebuilding. 5-bit quotient + 6-bit residual exact correction versus 11-bit exact derived raw aggregate with progressive reads, and raw sweep; equal cold-page model, common metadata page charged. No authentication or physical measurement. Raw can implement same prefix, old/new update may improve both.",
+  "cases": [
+    {
+      "kind": "stable",
+      "mode": "prefix",
+      "reads": 118,
+      "buildPages": 192,
+      "totalReadWithBuild": 310,
+      "writerTouches": 1,
+      "manifestReads": 11,
+      "certOps": 8448,
+      "rawTerms": 147456,
+      "refines": 0,
+      "early": 11,
+      "offCalls": 1,
+      "stale": 1,
+      "rawB": 24576,
+      "prefixB": 240,
+      "suffixB": 288,
+      "exactB": 0,
+      "metadataB": 256,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "got": 2,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "got": 0,
+          "reads": 2,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "mode": "exact",
+      "reads": 129,
+      "buildPages": 192,
+      "totalReadWithBuild": 321,
+      "writerTouches": 1,
+      "manifestReads": 11,
+      "certOps": 16896,
+      "rawTerms": 147456,
+      "refines": 22,
+      "early": 0,
+      "offCalls": 1,
+      "stale": 1,
+      "rawB": 24576,
+      "prefixB": 0,
+      "suffixB": 0,
+      "exactB": 528,
+      "metadataB": 256,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "got": 2,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "got": 0,
+          "reads": 3,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "mode": "raw",
+      "reads": 1152,
+      "buildPages": 0,
+      "totalReadWithBuild": 1152,
+      "writerTouches": 1,
+      "manifestReads": 0,
+      "certOps": 0,
+      "rawTerms": 589824,
+      "refines": 0,
+      "early": 0,
+      "offCalls": 1,
+      "stale": 0,
+      "rawB": 24576,
+      "prefixB": 0,
+      "suffixB": 0,
+      "exactB": 0,
+      "metadataB": 0,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "got": 2,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "mode": "prefix",
+      "reads": 140,
+      "buildPages": 192,
+      "totalReadWithBuild": 332,
+      "writerTouches": 1,
+      "manifestReads": 11,
+      "certOps": 16896,
+      "rawTerms": 147456,
+      "refines": 22,
+      "early": 0,
+      "offCalls": 1,
+      "stale": 1,
+      "rawB": 24576,
+      "prefixB": 240,
+      "suffixB": 288,
+      "exactB": 0,
+      "metadataB": 256,
+      "trace": [
+        {
+          "t": 0,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "got": 2,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 4,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "mode": "exact",
+      "reads": 140,
+      "buildPages": 192,
+      "totalReadWithBuild": 332,
+      "writerTouches": 1,
+      "manifestReads": 11,
+      "certOps": 21120,
+      "rawTerms": 147456,
+      "refines": 33,
+      "early": 0,
+      "offCalls": 1,
+      "stale": 1,
+      "rawB": 24576,
+      "prefixB": 0,
+      "suffixB": 0,
+      "exactB": 528,
+      "metadataB": 256,
+      "trace": [
+        {
+          "t": 0,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "got": 2,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 4,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "mode": "raw",
+      "reads": 1152,
+      "buildPages": 0,
+      "totalReadWithBuild": 1152,
+      "writerTouches": 1,
+      "manifestReads": 0,
+      "certOps": 0,
+      "rawTerms": 589824,
+      "refines": 0,
+      "early": 0,
+      "offCalls": 1,
+      "stale": 0,
+      "rawB": 24576,
+      "prefixB": 0,
+      "suffixB": 0,
+      "exactB": 0,
+      "metadataB": 0,
+      "trace": [
+        {
+          "t": 0,
+          "q": 1,
+          "got": 1,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 3,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "got": 1,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "got": 1,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 3,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "got": 1,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 1,
+          "got": 1,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "got": 1,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "got": 2,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 4,
+          "got": 1,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "got": 1,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    },
+    {
+      "kind": "mixed",
+      "mode": "prefix",
+      "reads": 131,
+      "buildPages": 192,
+      "totalReadWithBuild": 323,
+      "writerTouches": 1,
+      "manifestReads": 11,
+      "certOps": 13440,
+      "rawTerms": 147456,
+      "refines": 13,
+      "early": 2,
+      "offCalls": 1,
+      "stale": 1,
+      "rawB": 24576,
+      "prefixB": 240,
+      "suffixB": 288,
+      "exactB": 0,
+      "metadataB": 256,
+      "trace": [
+        {
+          "t": 0,
+          "q": 1,
+          "got": 1,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "got": 0,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "got": 2,
+          "reads": 2,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "got": 0,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "got": 2,
+          "reads": 2,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "got": 0,
+          "reads": 3,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 1,
+          "got": 1,
+          "reads": 3,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    },
+    {
+      "kind": "mixed",
+      "mode": "exact",
+      "reads": 138,
+      "buildPages": 192,
+      "totalReadWithBuild": 330,
+      "writerTouches": 1,
+      "manifestReads": 11,
+      "certOps": 20352,
+      "rawTerms": 147456,
+      "refines": 31,
+      "early": 0,
+      "offCalls": 1,
+      "stale": 1,
+      "rawB": 24576,
+      "prefixB": 0,
+      "suffixB": 0,
+      "exactB": 528,
+      "metadataB": 256,
+      "trace": [
+        {
+          "t": 0,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "got": 2,
+          "reads": 3,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "got": 0,
+          "reads": 4,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "got": 2,
+          "reads": 3,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "got": 0,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 1,
+          "got": 1,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 3,
+          "got": 0,
+          "reads": 4,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    },
+    {
+      "kind": "mixed",
+      "mode": "raw",
+      "reads": 1152,
+      "buildPages": 0,
+      "totalReadWithBuild": 1152,
+      "writerTouches": 1,
+      "manifestReads": 0,
+      "certOps": 0,
+      "rawTerms": 589824,
+      "refines": 0,
+      "early": 0,
+      "offCalls": 1,
+      "stale": 0,
+      "rawB": 24576,
+      "prefixB": 0,
+      "suffixB": 0,
+      "exactB": 0,
+      "metadataB": 0,
+      "trace": [
+        {
+          "t": 0,
+          "q": 1,
+          "got": 1,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 1,
+          "q": 3,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "got": 2,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 4,
+          "q": 3,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "got": 0,
+          "reads": 96,
+          "epoch": 0,
+          "off": false
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "got": 2,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": true
+        },
+        {
+          "t": 10,
+          "q": 1,
+          "got": 1,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        },
+        {
+          "t": 11,
+          "q": 3,
+          "got": 0,
+          "reads": 96,
+          "epoch": 1,
+          "off": false
+        }
+      ]
+    }
+  ]
+}
