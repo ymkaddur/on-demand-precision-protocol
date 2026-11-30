@@ -1,0 +1,55 @@
+name: M1 partial-sum thematic audit
+on:
+  push:
+    paths:
+      - 'OnDemandPrecision/PartialSum.lean'
+      - 'research/partial-sum-20261130/**'
+      - '.github/workflows/m1-partial-sum.yml'
+  pull_request:
+    paths:
+      - 'OnDemandPrecision/PartialSum.lean'
+      - 'research/partial-sum-20261130/**'
+      - '.github/workflows/m1-partial-sum.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          cd research/partial-sum-20261130
+          for pair in 'partial_sum PARTIAL_SUM_RESULTS' 'hierarchy_policy HIERARCHY_POLICY_RESULTS' 'syndrome_support SYNDROME_RESULTS'; do
+            read -r script expected <<< "$pair"
+            node "$script.js" > "$RUNNER_TEMP/$script.json"
+            diff -u "$expected.json" "$RUNNER_TEMP/$script.json"
+          done
+      - run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 --output lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst
+          echo '890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235  lean.tar.zst' | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Audit new module
+        run: |
+          set -euo pipefail
+          f=OnDemandPrecision/PartialSum.lean
+          if grep -En '(^|[^a-zA-Z_])(sorry|admit|native_decide|axiom)([^a-zA-Z_]|$)' "$f"; then exit 1; fi
+          cp "$f" "$RUNNER_TEMP/PartialSum.lean"
+          for name in $(grep -oE '^theorem [^ :]+' "$f" | awk '{print $2}'); do echo "#print axioms PartialSum.$name" >> "$RUNNER_TEMP/PartialSum.lean"; done
+          lean -j 1 "$RUNNER_TEMP/PartialSum.lean" | tee "$RUNNER_TEMP/partial-lean.log"
+          if grep -E ':(error|warning)|: (error|warning)|sorryAx' "$RUNNER_TEMP/partial-lean.log"; then exit 1; fi
+          python3 - <<'PY'
+          import os,re
+          s=open(os.environ['RUNNER_TEMP']+'/partial-lean.log').read()
+          r=re.findall(r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",s,re.M)
+          assert len(r)==9,r
+          for n,a in r:
+              assert set(x.strip() for x in a.split(',') if x.strip()) <= {'propext','Classical.choice','Quot.sound'},(n,a)
+          print('9 axiom audits passed')
+          PY
