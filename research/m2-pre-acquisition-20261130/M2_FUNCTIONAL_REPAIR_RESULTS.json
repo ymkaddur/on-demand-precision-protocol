@@ -1,0 +1,14 @@
+{
+  "scope": "Exact integer group-action repair, not arbitrary learned weights",
+  "identity": "s=64q+r, 5-bit q and 6-bit r; signed sum s−1024",
+  "packedRoundtrips": 1152,
+  "repairedLinearActions": 45,
+  "adaptiveTop1": 108,
+  "sourceBytes": 24576,
+  "summaryBytes": 528,
+  "rawExactSummaryBytes": 528,
+  "offMenu": "full raw fallback",
+  "version": "one mutation invalidates both summaries; full build charged",
+  "counterexample": "equal group sum does not identify row-dependent operand",
+  "source": "PRE_CERTIFICATE_RESULTS.json"
+}
