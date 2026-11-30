@@ -1,0 +1,578 @@
+{
+  "scope": "synthetic exact integers only; page geometry 4096B per independently padded stream plus 1 modeled manifest, whole-stream causal policy; not physical I/O nor native IQ",
+  "starTests": 2944,
+  "empty": 97,
+  "worlds": 20300,
+  "strictVsMarginal": 2377,
+  "laminarTests": 3072,
+  "laminarInconsistent": 236,
+  "nonLaminarRejected": true,
+  "quartet": 65536,
+  "directChecks": 131072,
+  "parityImage": 908626,
+  "parityOutOfBox": 843090,
+  "ordinalChecks": 65536,
+  "fullCodeBitsUniform": {
+    "raw": 16,
+    "rootOrdinal": 17.3284912109375,
+    "conditionalTree": 18.089141845703125
+  },
+  "maxSumFiber": 2736,
+  "region": {
+    "rows": 16,
+    "quartetsPerRow": 512,
+    "groups": 8192,
+    "cases": [
+      {
+        "name": "separated",
+        "winner": 0,
+        "modes": {
+          "tree": {
+            "decisionPages": 3,
+            "fullPages": 6,
+            "storedPages": 6,
+            "logicalBits": 117163,
+            "streamBits": [
+              49152,
+              28224,
+              19775,
+              20012
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          },
+          "ordinal": {
+            "decisionPages": 3,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 110582,
+            "streamBits": [
+              49152,
+              61430,
+              0,
+              0
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          },
+          "root_raw": {
+            "decisionPages": 3,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 180224,
+            "streamBits": [
+              49152,
+              131072,
+              0,
+              0
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          },
+          "raw_cols": {
+            "decisionPages": 4,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              32768,
+              32768,
+              32768,
+              32768
+            ],
+            "readSteps": [
+              2,
+              3,
+              0
+            ],
+            "decisionPasses": 4
+          },
+          "raw_rows": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              131072,
+              0,
+              0,
+              0
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          }
+        }
+      },
+      {
+        "name": "pair_consumer",
+        "winner": 3,
+        "modes": {
+          "tree": {
+            "decisionPages": 5,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 148165,
+            "streamBits": [
+              49152,
+              39927,
+              29522,
+              29564
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "ordinal": {
+            "decisionPages": 6,
+            "fullPages": 6,
+            "storedPages": 6,
+            "logicalBits": 141943,
+            "streamBits": [
+              49152,
+              92791,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "root_raw": {
+            "decisionPages": 7,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 180224,
+            "streamBits": [
+              49152,
+              131072,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "raw_cols": {
+            "decisionPages": 3,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              32768,
+              32768,
+              32768,
+              32768
+            ],
+            "readSteps": [
+              2,
+              3
+            ],
+            "decisionPasses": 3
+          },
+          "raw_rows": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              131072,
+              0,
+              0,
+              0
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          }
+        }
+      },
+      {
+        "name": "mixed",
+        "winner": 15,
+        "modes": {
+          "tree": {
+            "decisionPages": 7,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 148209,
+            "streamBits": [
+              49152,
+              39899,
+              29574,
+              29584
+            ],
+            "readSteps": [
+              0,
+              1,
+              3,
+              2
+            ],
+            "decisionPasses": 5
+          },
+          "ordinal": {
+            "decisionPages": 6,
+            "fullPages": 6,
+            "storedPages": 6,
+            "logicalBits": 141983,
+            "streamBits": [
+              49152,
+              92831,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "root_raw": {
+            "decisionPages": 7,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 180224,
+            "streamBits": [
+              49152,
+              131072,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "raw_cols": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              32768,
+              32768,
+              32768,
+              32768
+            ],
+            "readSteps": [
+              0,
+              3,
+              2,
+              1
+            ],
+            "decisionPasses": 5
+          },
+          "raw_rows": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              131072,
+              0,
+              0,
+              0
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          }
+        }
+      },
+      {
+        "name": "near_tie",
+        "winner": 15,
+        "modes": {
+          "tree": {
+            "decisionPages": 7,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 148896,
+            "streamBits": [
+              49152,
+              39952,
+              29984,
+              29808
+            ],
+            "readSteps": [
+              0,
+              1,
+              3,
+              2
+            ],
+            "decisionPasses": 5
+          },
+          "ordinal": {
+            "decisionPages": 6,
+            "fullPages": 6,
+            "storedPages": 6,
+            "logicalBits": 142192,
+            "streamBits": [
+              49152,
+              93040,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "root_raw": {
+            "decisionPages": 7,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 180224,
+            "streamBits": [
+              49152,
+              131072,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "raw_cols": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              32768,
+              32768,
+              32768,
+              32768
+            ],
+            "readSteps": [
+              3,
+              1,
+              2,
+              0
+            ],
+            "decisionPasses": 5
+          },
+          "raw_rows": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              131072,
+              0,
+              0,
+              0
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          }
+        }
+      },
+      {
+        "name": "one_coordinate",
+        "winner": 12,
+        "modes": {
+          "tree": {
+            "decisionPages": 6,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 147861,
+            "streamBits": [
+              49152,
+              39826,
+              29411,
+              29472
+            ],
+            "readSteps": [
+              0,
+              1,
+              3
+            ],
+            "decisionPasses": 4
+          },
+          "ordinal": {
+            "decisionPages": 6,
+            "fullPages": 6,
+            "storedPages": 6,
+            "logicalBits": 141717,
+            "streamBits": [
+              49152,
+              92565,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "root_raw": {
+            "decisionPages": 7,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 180224,
+            "streamBits": [
+              49152,
+              131072,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "raw_cols": {
+            "decisionPages": 2,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              32768,
+              32768,
+              32768,
+              32768
+            ],
+            "readSteps": [
+              3
+            ],
+            "decisionPasses": 2
+          },
+          "raw_rows": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              131072,
+              0,
+              0,
+              0
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          }
+        }
+      },
+      {
+        "name": "sparse",
+        "winner": 9,
+        "modes": {
+          "tree": {
+            "decisionPages": 7,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 155648,
+            "streamBits": [
+              49152,
+              40960,
+              32768,
+              32768
+            ],
+            "readSteps": [
+              0,
+              1,
+              3,
+              2
+            ],
+            "decisionPasses": 5
+          },
+          "ordinal": {
+            "decisionPages": 6,
+            "fullPages": 6,
+            "storedPages": 6,
+            "logicalBits": 147456,
+            "streamBits": [
+              49152,
+              98304,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "root_raw": {
+            "decisionPages": 7,
+            "fullPages": 7,
+            "storedPages": 7,
+            "logicalBits": 180224,
+            "streamBits": [
+              49152,
+              131072,
+              0,
+              0
+            ],
+            "readSteps": [
+              0,
+              1
+            ],
+            "decisionPasses": 3
+          },
+          "raw_cols": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              32768,
+              32768,
+              32768,
+              32768
+            ],
+            "readSteps": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "decisionPasses": 5
+          },
+          "raw_rows": {
+            "decisionPages": 5,
+            "fullPages": 5,
+            "storedPages": 5,
+            "logicalBits": 131072,
+            "streamBits": [
+              131072,
+              0,
+              0,
+              0
+            ],
+            "readSteps": [
+              0
+            ],
+            "decisionPasses": 2
+          }
+        }
+      }
+    ]
+  }
+}

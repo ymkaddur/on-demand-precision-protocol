@@ -1,0 +1,88 @@
+{
+  "scope": "finite exact deterministic prefix codes; known query; joint world/query mass; node/path dependent nonnegative read/stop costs; unused leaves allowed, no physical cache modeled",
+  "hierarchyCases": 1060,
+  "feasibleCases": 623,
+  "completeCases": 225,
+  "nonNestedCases": 716,
+  "fragmentation": {
+    "need": 3,
+    "feasible": false,
+    "code": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "levels": [
+      [
+        {
+          "worlds": [
+            0,
+            1,
+            2
+          ],
+          "need": 2
+        },
+        {
+          "worlds": [
+            3,
+            4
+          ],
+          "need": 1
+        }
+      ],
+      [
+        {
+          "worlds": [
+            0
+          ],
+          "need": 1
+        },
+        {
+          "worlds": [
+            1
+          ],
+          "need": 1
+        },
+        {
+          "worlds": [
+            2
+          ],
+          "need": 1
+        },
+        {
+          "worlds": [
+            3,
+            4
+          ],
+          "need": 1
+        }
+      ]
+    ]
+  },
+  "policyCases": 90,
+  "strict": 56,
+  "monotoneCases": 23,
+  "assignments": 26304,
+  "threeDemand": {
+    "optimalCost": 24,
+    "earliestCost": 60,
+    "mass": 12,
+    "meanOptimal": 2,
+    "meanEarliest": 5,
+    "optimalCode": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "earliestCode": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  "closureChecks": 890
+}
